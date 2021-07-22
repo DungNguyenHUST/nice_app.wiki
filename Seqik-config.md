@@ -1,3 +1,4 @@
+https://www.dnlblog.com/posts/config-sidekiq-va-redis-tren-production
 ### Trên server deploy chúng ta kiểm tra group hiện tại của người dùng deploy bằng cách chạy lệnh:
 
 ### groups
